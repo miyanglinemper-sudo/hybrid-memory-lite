@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-memory-lite"
+version = "2.0.0"
+description = "Lightweight SQLite FTS5 + BM25 Hybrid Long-Term Memory, Context Purifier, and Async Event Bus for AI Agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+hybrid-memory = "hybrid_memory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hybrid_memory*"]
